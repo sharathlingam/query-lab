@@ -44,6 +44,14 @@ Then open http://localhost:5173 and press **Start the course**.
 
 To build a static site you can host anywhere: `pnpm build` (output in `dist/`), preview with `pnpm preview`.
 
+## Deploy your own copy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fsharathlingam%2Fquery-lab&project-name=query-lab&repository-name=query-lab)
+
+Click the button, or import the repo at [vercel.com/new](https://vercel.com/new) — `vercel.json` already configures the build (`pnpm build` → `dist/`) and routing, so no settings are needed. With the Vercel CLI: `npx vercel --prod`.
+
+It's a static site, so any static host works too — just serve `dist/` and send unknown paths to `index.html` (the app uses client-side routing).
+
 ## How to use it
 
 - **Lessons**: read, run the examples, then change them. Breaking a query on purpose and reading the error is one of the fastest ways to learn.
